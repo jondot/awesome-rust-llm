@@ -39,6 +39,7 @@ You must respond with ONLY one of the following commands AND NOTHING ELSE:
 * [autorust](https://github.com/minskylab/auto-rust) - macros that generate AI driven rust code in compile time
 * [clerk](https://github.com/blankenshipz/clerk) - LLM based file organizer
 * [gptcommit](https://github.com/zurawiki/gptcommit) - prepare commit message with GPT
+* [ailoy](https://github.com/brekkylab/ailoy) - open-source agent SDK that gives every agent its own Linux microVM sandbox, with Python, Node.js and Rust APIs
 
 
 ## LLM Memory
