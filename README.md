@@ -39,7 +39,7 @@ You must respond with ONLY one of the following commands AND NOTHING ELSE:
 * [autorust](https://github.com/minskylab/auto-rust) - macros that generate AI driven rust code in compile time
 * [clerk](https://github.com/blankenshipz/clerk) - LLM based file organizer
 * [gptcommit](https://github.com/zurawiki/gptcommit) - prepare commit message with GPT
-
+* [voice-pipes](https://github.com/myned-ai/voice-pipes) - modular real-time conversational voice AI runtime in safe Rust with WebSocket streaming, instant barge-in, 20+ local/cloud plugins, and per-turn Gantt observability.
 
 ## LLM Memory
 
